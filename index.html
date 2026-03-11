@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div>
+    <nav>
+      <a href="index.html">🏠 Início</a>
+      <a href="#sobre">👤 Sobre Mim</a>
+      <a href="#habilidades">🧠 Habilidades</a>
+      <a href="#projetos">💻 Projetos</a>
+      <a href="#formacao">🎓 Formação</a>
+      <a href="#servicos">⚙️ Serviços</a>
+      <a href="#contato">📩 Contato</a>
+    </nav>
+  </div>
+  <label class="switch">
+  <input type="checkbox" id="themeSwitch" onclick="toggleDark()">
+  <span class="slider"></span>
+</label>
+</header>
+
+<section id="centro">
+  <h1>Bernardo Garajau 
+Silva
+</h1>
+ <h1>| Estudante de Tecnologia | 
+</h1>
+<img src="me.jpg" width="210" style="border-radius:50%">
+<div class="scroll-ball" onclick="document.getElementById('sobre').scrollIntoView({behavior:'smooth'})">⬇</div>
+</section>
+
+<section id="sobre">
+  <h2>Sobre Mim</h2>
+  <div class="quadrado">Tenho 16 anos e sou apaixonado por tecnologia.  Meu Objetivo é  incentivar outras pessoas à gostar também
+ e, ao mesmo tempo, buscar oportunidades em empresas inovadoras onde eu possa contribuir para o crescimento tecnológico e estratégico da organização.
+Tenho interesse em áreas como desenvolvimento web e inteligência artificial, estou sempre em busca de aprender mais sobre esses campos. 
+Sou comprometido com meu crescimento pessoal e profissional, buscando agregar valor a cada oportunidade. Acredito que um bom relacionamento com as pessoas é essencial, e sempre tento promover um ambiente colaborativo, seja em grupos de estudo ou projetos, onde posso contribuir e aprender com os outros.
+</div>
+</section>
+
+<section id="habilidades">
+  <h2>Habilidades</h2>
+  <div class="quadrado">
+
+    <div>
+      <h3>HardSkills</h3>
+<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img src="html-skill-icon.a4359260 (1).svg" width="50"/></a>
+<a href="https://aws.amazon.com/pt/what-is/sql/"><img src="css-skill-icon.55675769 (2).svg" width="50"/></a>
+<a href="https://www.figma.com/files/team/1380600434121660733/recents-and-sharing?fuid=1380600431721881167"><img src="figma-skill-icon.5f3f3dd8 (1).svg" width="50"/></a>
+    </div>
+
+    <div>
+      <h3>SoftSkills</h3>
+      <ul>
+        <li>Trabalho em equipe</li>
+        <li>Bom relacionamento</li>
+        <li>Comunicação eficaz</li>
+        <li>Empatia</li>
+        <li>Inteligência emocional</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+<br>
+<br>
+<section id="projetos" class="projetos">
+ <a href="https://github.com/"><img src="download (4).png" class="icon-git" alt=""></a>
+    <h2>Meus Projetos</h2>
+
+    <div class="projeto-container">
+
+        <a href="https://github.com/Bernardpxl/CRIA-O-DE-SITE-E-commerce" class="projeto-btn">
+            E-commerce
+        </a>
+
+        <a href="https://github.com/Bernardpxl/SiteBitmapPhotographyMulti" class="projeto-btn">
+            Bitmap Photo
+        </a>
+
+    </div>
+
+</section>
+
+<br>
+<br>
+
+<section id="formacao">
+<h2>Formação</h2>
+<div style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px; margin-top:20px;">
+
+
+<div style="background: #0066b9; color:white; padding:20px; border-radius:10px; width:260px;">
+<strong>2023 - Colégio Santa Rita</strong><br>
+• Conclusão do Ensino Fundamental<br>
+• Unidade Barreiro
+</div>
+
+
+<div style="background: #0066b9; color:white; padding:20px; border-radius:10px; width:260px;">
+<strong>2024 – COTEMIG – Colégio e Faculdade</strong><br>
+• Estudante de Tecnologia<br>
+• Unidade Barreiro<br>
+• 1ª Série Tarde
+</div>
+
+
+<div style="background: #0066b9; color:white; padding:20px; border-radius:10px; width:260px;">
+<strong>2025 – COTEMIG – Colégio e Faculdade</strong><br>
+• Estudante de Tecnologia<br>
+• Unidade Barreiro<br>
+• 2ª Série Tarde – Em Andamento
+</div>
+
+
+</div>
+</section>
+
+<section id="servicos">
+<h2>Serviços</h2>
+<p>O que eu posso fazer por você.</p>
+
+
+<div class= "servicos3">
+
+
+<button onclick="openModal('web')" class="btn-servico" background:#9d9d9d; border-radius:50px; border:none; font-size:16px; cursor:pointer;">
+Desenvolvimento Web
+</button>
+
+
+<button onclick="openModal('design')" class="btn-servico" background:#9d9d9d; border-radius:50px; border:none; font-size:16px; cursor:pointer;">
+Design de Interface
+</button>
+
+
+</div>
+</section>
+
+<section id="contato">
+  <h2>Entre em Contato</h2>
+  <div class="quadrado">
+    <input type="text" placeholder="Nome:">
+    <input type="text" placeholder="Email:">
+<input type="text" placeholder="Telefone: (00) 00000-0000">
+    <textarea rows="4" placeholder="Digite sua Mensagem:"></textarea>
+    <button>Enviar</button>
+  </div>
+</section>
+
+<footer>
+<h5>Email: 12402249@aluno.cotemig.com.br <br>
+Telefone: (31)  98685-2011 <br>
+Endereço: Rua R. Santa Cruz, 546 - Barroca, <br>
+Belo Horizonte
+  <br>
+  <br>
+   <br>
+  <a href="#" class="curriculobtn" style="color: white; background: black;"><button>Meu Currículo</button> </a>
+    <br>
+  <br>
+   <br>
+Redes Sociais
+  <br>
+  <br>
+<a href="https://www.linkedin.com/in/bernardo-garajau-silva-4a513033a/"><img src="linkedin-svgrepo-com (1).svg" height="30px"alt=""></a>
+<a href="https://www.instagram.com/bernardo.grj/"><img src="download (2) (1).png" height="30px" alt=""></a>
+<a href="https://github.com/Bernardpxl"><img src="download (4).png" height="35px" alt=""></a>
+</h5>
+© 2025  Bernardo Garajau Silva. Todos os direitos reservados.
+</footer>
+
+
+<div class="modal-bg" id="modalBg" onclick="closeModal(event)">
+  <div class="modal" id="modalContent"></div>
+</div>
+
+
+<script src="script.js"></script>
+
+  
+
+</body>
+</html>
